@@ -1,0 +1,5 @@
+echo langchain > requirements.txt
+echo langgraph >> requirements.txt
+echo pandas >> requirements.txt
+echo openai >> requirements.txt
+echo tiktoken >> requirements.txt

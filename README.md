@@ -1,3 +1,6 @@
+![AI Career Roadmap Generator](banner.png)
+
+
 # 🎯 AI Career Roadmap Generator  
 *A LangChain + LangGraph demo for educational career guidance.*
 
